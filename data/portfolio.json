@@ -1,0 +1,181 @@
+{
+ "name": "Durga Prasad Yadav",
+ "initials": "DY",
+ "role": "AI Consultant",
+ "value": "AWS Certified Solutions Architect and accredited instructor with 9+ years across cloud, DevOps and AI/ML training.",
+ "photo": "assets/photo.jpg",
+ "resume": "assets/resume.pdf",
+ "email": "cloudurga@gmail.com",
+ "github": "cloudurga",
+ "linkedin": "https://www.linkedin.com/in/durgaprasadyadavg/",
+ "availability": "",
+ "formspree": "",
+ "lastUpdated": "23 December 2026",
+ "about": "I work on AI application deployment on cloud. Before this, I designed and delivered hands-on AWS, Azure, GCP and AI/ML training for corporate and academic learners, mentoring 5000+ professionals, including for Adobe, Deloitte, TCS, HCL and Tech Mahindra.",
+ "skills": [
+  {
+   "category": "AI and ML",
+   "items": [
+    "TensorFlow",
+    "Keras",
+    "Scikit-learn",
+    "Pandas",
+    "NumPy"
+   ]
+  },
+  {
+   "category": "AWS",
+   "items": [
+    "EC2",
+    "S3",
+    "IAM",
+    "VPC",
+    "CloudFormation",
+    "Route 53",
+    "CloudWatch",
+    "Elastic Beanstalk"
+   ]
+  },
+  {
+   "category": "Azure",
+   "items": [
+    "Virtual Machines",
+    "Azure AD",
+    "Load Balancer",
+    "Azure SQL",
+    "Virtual Networking"
+   ]
+  },
+  {
+   "category": "Google Cloud",
+   "items": [
+    "Compute Engine",
+    "GKE",
+    "Cloud Storage",
+    "Cloud Monitoring"
+   ]
+  },
+  {
+   "category": "DevOps and IaC",
+   "items": [
+    "Terraform",
+    "CloudFormation",
+    "Docker",
+    "Kubernetes",
+    "Jenkins",
+    "Git"
+   ]
+  },
+  {
+   "category": "Scripting and Linux",
+   "items": [
+    "Python",
+    "Bash",
+    "RHEL",
+    "Ubuntu",
+    "Fedora"
+   ]
+  },
+  {
+   "category": "Networking and security",
+   "items": [
+    "CCNA",
+    "Palo Alto",
+    "Checkpoint",
+    "IAM",
+    "Risk Management"
+   ]
+  },
+  {
+   "category": "Training",
+   "items": [
+    "Curriculum design",
+    "Hands-on labs",
+    "Certification coaching"
+   ]
+  }
+ ],
+ "projects": [],
+ "capstone": null,
+ "blog": [],
+ "experience": [
+  {
+   "role": "AI Consultant",
+   "org": "Calibo",
+   "period": "Sep 2026 – Present",
+   "points": [
+    "AI application deployment on cloud."
+   ]
+  },
+  {
+   "role": "AWS and AI Data Analytics Trainer",
+   "org": "Tech Mahindra Foundation",
+   "period": "Dec 2024 – Sep 2026",
+   "points": [
+    "Delivered AWS re/Start training, mentoring 4+ batches and 100+ learners.",
+    "Ran sessions on core AWS services and CCNA networking."
+   ]
+  },
+  {
+   "role": "AWS Trainer",
+   "org": "Mapping Skills Technology Pvt. Ltd.",
+   "period": "Oct 2022 – Dec 2024",
+   "points": [
+    "Delivered AWS re/Start and AI programs across India and Malaysia."
+   ]
+  },
+  {
+   "role": "Sr. Technical Trainer",
+   "org": "Wanforce Technology",
+   "period": "Dec 2019 – Mar 2022",
+   "points": [
+    "Trained learners in AWS, networking, Linux and security."
+   ]
+  },
+  {
+   "role": "Cloud Trainer and Founder",
+   "org": "DCyborg India",
+   "period": "Dec 2017 – Dec 2019",
+   "points": [
+    "Co-founded the company and built its technical team."
+   ]
+  },
+  {
+   "role": "Sr. Research Engineer",
+   "org": "Techtron Technology, Delhi",
+   "period": "Jun 2016 – Sep 2017",
+   "points": [
+    "Built embedded systems and automation prototypes."
+   ]
+  },
+  {
+   "role": "Research Engineer Trainee (Internship)",
+   "org": "Robosapiens India",
+   "period": "Jul 2015 – Oct 2015",
+   "points": [
+    "Robotics and embedded systems mini-projects."
+   ]
+  }
+ ],
+ "education": [
+  {
+   "degree": "M.Tech, Artificial Intelligence and Machine Learning",
+   "school": "BITS Pilani (WILP)",
+   "years": "2024–2026",
+   "note": "Deep Learning, Natural Language Processing and Reinforcement Learning."
+  },
+  {
+   "degree": "Bachelor of Technology",
+   "school": "V.B.S. Purvanchal University",
+   "years": "2012–2016",
+   "note": "Built an autonomous obstacle-detecting robotic vehicle prototype."
+  }
+ ],
+ "certifications": [
+  "AWS Certified Solutions Architect – Associate",
+  "AWS Accredited Instructor – AWS re/Start Program",
+  "Cisco Certified Network Associate (CCNA) as Trainer Certificate",
+  "Cloud Application Developer – Generation India",
+  "CAD Certification – NASSCOM / Skill India / SIB"
+ ]
+}
